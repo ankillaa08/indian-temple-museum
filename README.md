@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Indian Temple Museum: A Virtual 3D Experience
 
 Welcome to the Indian Temple Museum, an interactive 3D project that brings the rich heritage of Indian temples, artifacts, and cultural symbols to life. This project is designed to be an immersive and educational experience for everyone, from students and developers to anyone curious about Indian culture.
@@ -168,3 +169,6 @@ Every project has its challenges, and this one was no exception. Here are a few 
 This project was a labor of love, created to share the beauty and richness of Indian culture with the world. We hope you enjoy exploring the Indian Temple Museum as much as we enjoyed building it. Whether you're a developer, a student, or just someone who loves to learn, we invite you to step into our virtual world and experience a piece of history.
 
 Thank you for visiting!
+=======
+# indian-temple-museum
+>>>>>>> 9fc2bd026efcc81c18aea5acb0b7b6b1a205896a
